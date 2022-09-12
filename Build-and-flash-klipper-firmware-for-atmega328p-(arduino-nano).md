@@ -79,4 +79,4 @@ Attention: change the id according to your board ( use "ls /dev/serial/by-id" to
 
 Check the id of your board and implement to printer.cfg to import mcu(atmega328p) to your printer
 
-You can use port pin from arduino nano from the image upper  
+You can use port pin from arduino nano from [the image upper](https://github.com/NamkingWIN/3d_print/wiki/Build-and-flash-klipper-firmware-for-atmega328p-(arduino-nano)#arduino-nano-pinout)  
