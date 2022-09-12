@@ -3,7 +3,7 @@ My plan is using Arduino nano to control the V0 simple display . Because I can n
 Thats why I want to use arduino nano to control this display.
 
 Here are my steps to make the arduino work with klipper:
-### 1. Update the bootloader for your arduino nano. 
+## 1. Update the bootloader for your arduino nano. 
 
 I use [optiboot](https://github.com/Optiboot/optiboot).
 You will need the usbasp device to flash bootloader for nano ( That I used same [this](https://www.aliexpress.com/item/1005001870199876.html?spm=a2g0o.search0304.0.0.31886f71LABLjU&algo_pvid=9574113b-e3ba-4970-821d-cff6148566ed&algo_exp_id=9574113b-e3ba-4970-821d-cff6148566ed-5&pdp_ext_f=%7B%22sku_id%22%3A%2212000017952210589%22%7D&pdp_npi=2%40dis%21VND%2196209.0%2176920.0%21%21%21%21%21%40210318c916629553151083631eab4f%2112000017952210589%21sea))
@@ -13,7 +13,7 @@ Make sure you connect the arduino nano and uspasp over iscp pins on arduino nano
 [Arduino nano pinout]()
 ![](https://www.avrfreaks.net/sites/default/files/nano_0.png)
 
-Now, Flashing bootloader by follow this [this](https://www.electronics-lab.com/burning-the-bootloader-on-atmega328-using-usbasp-programmer/) or view on below:
+Now, Flashing bootloader by follow this [this](https://www.electronics-lab.com/burning-the-bootloader-on-atmega328-using-usbasp-programmer/) and [this](https://www.instructables.com/USBASP-Installation-in-Windows-10/) or view on the summary on bellow:
 
 All we need:
 
@@ -21,7 +21,7 @@ All we need:
 
      2. Zadig (install the usbasp driver) --> [Link](https://zadig.akeo.ie/downloads/)
 
-First thing is install driver for usbasp: open Zadig application and following images below
+### First thing is install driver for usbasp: open Zadig application and following images below
 
 ![](https://content.instructables.com/ORIG/FPR/189O/K4Z238ST/FPR189OK4Z238ST.png?auto=webp&frame=1&fit=bounds&md=43783153729bc61dd3eef78f6022bdf2)
 
@@ -33,7 +33,7 @@ First thing is install driver for usbasp: open Zadig application and following i
 
 ![](https://content.instructables.com/ORIG/F5O/0P4E/K4Z23B19/F5O0P4EK4Z23B19.png?auto=webp&frame=1&fit=bounds&md=350c4d424bd23c6af071a3bf2efbacbc)
 
-Flashing time: open AVRdude application and follow at below
+### Flashing time: open AVRdude application and follow at below
 
 ![](https://www.electronics-lab.com/wp-content/uploads/2018/03/Avrdude-USBasp.png)
 
@@ -47,7 +47,7 @@ Flashing time: open AVRdude application and follow at below
 
 OK, now you have a arduino nano with new bootloader
 
-### 2. Build firmware for atmega328p (arduino nano)
+## 2. Build firmware for atmega328p (arduino nano)
 
 You can follow the guide from klipper website to build firware. I use 16Mhz for clock
 
