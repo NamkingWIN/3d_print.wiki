@@ -10,7 +10,7 @@ You will need the usbasp device to flash bootloader for nano ( That I used same 
 
 Make sure you connect the arduino nano and uspasp over iscp pins on arduino nano right. This image below provide you all pins on arduino nano (include iscp pins)
 
-### [Arduino nano pinout]()
+### Arduino nano pinout
 ![](https://www.avrfreaks.net/sites/default/files/nano_0.png)
 
 Now, Flashing bootloader by follow this [this](https://www.electronics-lab.com/burning-the-bootloader-on-atmega328-using-usbasp-programmer/) and [this](https://www.instructables.com/USBASP-Installation-in-Windows-10/) or view on the summary on bellow:
