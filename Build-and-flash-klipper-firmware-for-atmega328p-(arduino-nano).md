@@ -79,4 +79,4 @@ Attention: change the id according to your board ( use "ls /dev/serial/by-id" to
 
 Check the id of your board and implement to printer.cfg to import mcu(atmega328p) to your printer
 
-
+You can use port pin from arduino nano from the image upper  
