@@ -1,4 +1,4 @@
-# Configuration for MKS-TS35 V2.0 working with klipper screen
+
 I have read and followed by this [guide](https://github.com/willngton/3DPrinterConfig/blob/main/mks_ts35/mks_ts35_guide_archived.md) from [willngton](https://github.com/willngton). Unfortunately, this post base on the old OS (raspbian) so it does not work on the new OS (raspberry Pi os) anymore. Some steps will be change from this guide, and I will show you about it.
 
 Lets begin...
