@@ -73,7 +73,7 @@ After that, you can compile the firmware successfully.
 
 Next step, flash firmware to arduino nano: just do by this code
 
-      `make flash FLASH_DEVICE=/dev/serial/by-id/usb-1a86_USB2.0-Serial-if00-port0`
+      make flash FLASH_DEVICE=/dev/serial/by-id/usb-1a86_USB2.0-Serial-if00-port0
 
 Attention: change the id according to your board ( use "ls /dev/serial/by-id" to check).
 
